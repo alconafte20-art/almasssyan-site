@@ -1,0 +1,21 @@
+.doc {
+  display: grid;
+  gap: 1rem;
+  max-width: calc(68ch + var(--margin) * 2);
+}
+.doc h2 {
+  margin-top: 1.75rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.doc p {
+  font-size: 1.05rem;
+  color: var(--fg);
+}
+.draft {
+  padding: 1rem 1.2rem;
+  box-shadow: inset 0 0 0 1px var(--accent);
+  color: var(--accent) !important;
+  font-weight: 500;
+}

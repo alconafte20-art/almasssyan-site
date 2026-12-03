@@ -1,0 +1,35 @@
+.stamp {
+  --s: 5.25rem;
+  display: inline-grid;
+  place-items: center;
+  align-content: center;
+  gap: 0.2rem;
+  width: var(--s);
+  height: var(--s);
+  padding: 0.35rem;
+  color: var(--signal);
+  border: 2px solid currentColor;
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+  transform: rotate(-7deg);
+  text-align: center;
+  user-select: none;
+  flex: none;
+}
+.sm {
+  --s: 4rem;
+}
+.lg {
+  --s: 7rem;
+}
+.zh {
+  font-size: calc(var(--s) * 0.3);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.06em;
+}
+.ru {
+  font-size: calc(var(--s) * 0.105);
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+}

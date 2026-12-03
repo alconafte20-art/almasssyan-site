@@ -1,0 +1,231 @@
+.form {
+  display: grid;
+  gap: clamp(1.25rem, 2vw, 1.9rem);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.field label {
+  color: var(--muted);
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  min-height: 3.1rem;
+  padding: 0.55rem 0;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line-strong);
+  border-radius: 0;
+  color: var(--fg);
+  font-size: clamp(1.15rem, 1.5vw, 1.45rem);
+  letter-spacing: -0.01em;
+  outline: none;
+  appearance: none;
+  transition: border-color 0.35s var(--ease-out);
+}
+.field textarea {
+  resize: vertical;
+  min-height: 4.6rem;
+  line-height: 1.35;
+}
+.field ::placeholder {
+  color: var(--muted);
+  opacity: 0.6;
+}
+.field input:focus-visible,
+.field textarea:focus-visible,
+.field select:focus-visible {
+  border-bottom-color: var(--fg);
+  box-shadow: 0 1px 0 0 var(--fg);
+}
+.field select option {
+  background: var(--ink);
+  color: var(--bone);
+}
+
+.select {
+  position: relative;
+}
+.select::after {
+  content: '';
+  position: absolute;
+  right: 0.2rem;
+  top: 50%;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+
+.field[data-invalid='true'] input,
+.field[data-invalid='true'] textarea {
+  border-bottom-color: var(--error, var(--signal));
+  box-shadow: 0 1px 0 0 var(--error, var(--signal));
+}
+.error {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--error, var(--signal));
+}
+
+.hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  padding-top: 0.5rem;
+}
+
+.consent {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 30rem;
+}
+.check {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.check input {
+  position: absolute;
+  opacity: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin: 0;
+  cursor: pointer;
+}
+.box {
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  border: 1.5px solid var(--fg);
+  display: grid;
+  place-items: center;
+  transition: background 0.3s var(--ease-out);
+}
+.box::after {
+  content: '';
+  width: 0.7rem;
+  height: 0.38rem;
+  border-left: 2px solid var(--bg);
+  border-bottom: 2px solid var(--bg);
+  transform: translateY(-0.08rem) rotate(-45deg) scale(0);
+  transition: transform 0.35s var(--ease-out);
+}
+.check input:checked + .box {
+  background: var(--fg);
+}
+.check input:checked + .box::after {
+  transform: translateY(-0.08rem) rotate(-45deg) scale(1);
+}
+.check input:focus-visible + .box {
+  outline: 2px solid var(--fg);
+  outline-offset: 3px;
+}
+.policy {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.live:empty {
+  display: none;
+}
+.fail {
+  padding: 0.9rem 1rem;
+  border: 1.5px solid currentColor;
+  font-weight: 500;
+}
+.fail a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* ------------------------------ Успех ----------------------------------- */
+
+.done {
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+  justify-items: start;
+  padding-block: 0.5rem;
+}
+.doneStamp {
+  color: var(--stamp, var(--signal));
+  animation: stamp 0.55s var(--ease-out) both;
+}
+@keyframes stamp {
+  from {
+    transform: rotate(-7deg) scale(2.2);
+    opacity: 0;
+  }
+  to {
+    transform: rotate(-7deg) scale(1);
+    opacity: 1;
+  }
+}
+.doneTitle {
+  font-size: clamp(3rem, 6vw, 6.5rem);
+  line-height: 0.86;
+}
+.doneText {
+  max-width: 44ch;
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+}
+.doneActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.again {
+  padding-block: 0.4rem;
+  border-bottom: 1px solid currentColor;
+}
+
+@media (max-width: 760px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .foot :global(button) {
+    width: 100%;
+  }
+  /* 16px+ в полях, чтобы iOS не увеличивал страницу при фокусе */
+  .field input,
+  .field textarea,
+  .field select {
+    font-size: 1.125rem;
+  }
+}

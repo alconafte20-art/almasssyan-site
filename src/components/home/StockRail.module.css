@@ -1,0 +1,144 @@
+.rail {
+  position: relative;
+  background: var(--bg);
+  color: var(--fg);
+  padding-block: clamp(4.5rem, 9vw, 8rem);
+  overflow: hidden;
+}
+
+/* Без JS / на смартфоне / reduced-motion — нативная горизонтальная прокрутка */
+.viewport {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--margin);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.track {
+  display: flex;
+  align-items: stretch;
+  gap: clamp(1.25rem, 2.6vw, 3rem);
+  width: max-content;
+  padding-inline: var(--margin);
+  will-change: transform;
+}
+
+/* Десктоп: секция закреплена, ленту двигает ScrollTrigger */
+.pinned {
+  height: 100svh;
+  min-height: 38rem;
+  padding-block: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.pinned .viewport {
+  overflow: visible;
+}
+
+.intro {
+  flex: none;
+  width: min(34rem, 34vw);
+  display: grid;
+  align-content: space-between;
+  gap: 2rem;
+  padding-right: clamp(1rem, 3vw, 4rem);
+  scroll-snap-align: start;
+}
+.title {
+  font-size: clamp(3.4rem, 7.2vw, 8rem);
+  line-height: 0.84;
+}
+.lead {
+  max-width: 28ch;
+  font-size: var(--fs-small);
+}
+
+.item {
+  flex: none;
+  width: clamp(20rem, 38vw, 44rem);
+  scroll-snap-align: start;
+}
+.item :global(img) {
+  /* параллакс фото внутри рамки */
+  translate: var(--shift, 0) 0;
+  scale: 1.14;
+}
+.item:nth-child(even) {
+  padding-top: clamp(1.5rem, 5svh, 4rem);
+}
+
+.all {
+  flex: none;
+  width: clamp(18rem, 30vw, 32rem);
+  display: grid;
+  align-content: center;
+  gap: 0.5rem;
+  padding-left: clamp(1rem, 3vw, 4rem);
+  border-left: 1px solid var(--line);
+  scroll-snap-align: end;
+}
+.allNum {
+  font-size: clamp(8rem, 19vw, 20rem);
+  line-height: 0.78;
+  color: var(--signal);
+}
+.allText {
+  font-size: clamp(2.4rem, 4vw, 4.25rem);
+  line-height: 0.88;
+}
+.allArrow {
+  margin-top: 1.5rem;
+  transition: transform 0.7s var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .all:hover .allArrow {
+    transform: translateX(1rem);
+  }
+}
+
+.progress {
+  position: absolute;
+  inset: auto var(--margin) clamp(1.5rem, 4svh, 3rem) var(--margin);
+  height: 1px;
+  background: var(--line);
+  display: none;
+}
+.pinned .progress {
+  display: block;
+}
+.progress span {
+  position: absolute;
+  inset: 0;
+  background: var(--signal);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+@media (max-width: 760px) {
+  .track {
+    gap: 1rem;
+  }
+  .intro {
+    width: 78vw;
+    padding-right: 0;
+  }
+  .item {
+    width: 82vw;
+  }
+  .item:nth-child(even) {
+    padding-top: 0;
+  }
+  .item :global(img) {
+    scale: 1.03;
+  }
+  .all {
+    width: 70vw;
+  }
+}

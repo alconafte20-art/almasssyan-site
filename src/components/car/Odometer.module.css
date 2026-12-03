@@ -1,0 +1,46 @@
+.odo {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 2px;
+}
+.cell {
+  position: relative;
+  display: block;
+  width: 0.62em;
+  height: 1em;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--font-mono);
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.cell::after {
+  /* «стекло» барабана */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 28%, transparent 72%, rgba(0, 0, 0, 0.55));
+  pointer-events: none;
+}
+.lead {
+  color: rgba(244, 242, 237, 0.32);
+}
+.reel {
+  display: flex;
+  flex-direction: column;
+  will-change: transform;
+}
+.reel span {
+  display: block;
+  height: 1em;
+  line-height: 1em;
+}
+.unit {
+  align-self: flex-end;
+  margin-left: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}

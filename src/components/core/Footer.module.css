@@ -1,0 +1,97 @@
+.footer {
+  position: relative;
+  background: var(--bg);
+  color: var(--fg);
+  border-top: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--gutter);
+  padding-block: clamp(3rem, 6vw, 6rem) clamp(2rem, 4vw, 4rem);
+}
+
+.col {
+  display: grid;
+  align-content: start;
+  gap: 1.1rem;
+}
+
+.list {
+  display: grid;
+  gap: 0.7rem;
+  font-size: clamp(1.05rem, 1.25vw, 1.3rem);
+  letter-spacing: -0.01em;
+}
+.list a {
+  display: inline-grid;
+  gap: 0.1rem;
+  transition: color 0.4s var(--ease-out);
+}
+.hint {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .list a:hover,
+  .privacy:hover {
+    color: var(--signal);
+  }
+}
+
+.wordWrap {
+  display: flex;
+  justify-content: center;
+  padding-inline: var(--margin);
+  border-top: 1px solid var(--line);
+  user-select: none;
+  container-type: inline-size;
+}
+.wordmark {
+  /* «ALMASSSYAN» ровно во всю ширину колонки: ширина надписи ≈ 4.02 кегля */
+  font-size: 24.6cqw;
+  line-height: 0.74;
+  letter-spacing: -0.005em;
+  padding-top: 0.09em;
+  margin-bottom: -0.035em;
+  white-space: nowrap;
+  color: var(--fg);
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3fr);
+  gap: var(--gutter);
+  align-items: start;
+  padding-block: 1.5rem calc(1.5rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+}
+.note {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  max-width: 62ch;
+}
+.privacy {
+  justify-self: end;
+  transition: color 0.4s var(--ease-out);
+}
+
+@media (max-width: 900px) {
+  .top {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2.5rem;
+  }
+  .bottom {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .privacy {
+    justify-self: start;
+  }
+}

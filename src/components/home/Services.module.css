@@ -1,0 +1,109 @@
+.head {
+  align-items: end;
+  row-gap: 1.5rem;
+  margin-bottom: clamp(2.5rem, 6vw, 6rem);
+}
+.label {
+  grid-column: 1 / span 2;
+  align-self: start;
+  padding-top: 0.6rem;
+}
+.title {
+  grid-column: 3 / -1;
+}
+
+.list {
+  border-top: 1px solid var(--line-strong);
+}
+
+.row {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  align-items: baseline;
+  padding-block: clamp(1.4rem, 2.6vw, 2.6rem);
+  border-bottom: 1px solid var(--line-strong);
+  isolation: isolate;
+  transition: color 0.55s var(--ease-out);
+}
+
+.fill {
+  position: absolute;
+  inset: 0 calc(var(--margin) * -1);
+  z-index: -1;
+  background: var(--fg);
+  transform: scaleY(0);
+  transform-origin: 50% 100%;
+  transition: transform 0.65s var(--ease-out);
+}
+
+.num {
+  grid-column: 1 / span 2;
+  color: var(--accent);
+  transition: color 0.55s var(--ease-out);
+}
+.name {
+  grid-column: 3 / span 5;
+  font-size: clamp(2.5rem, 5.4vw, 5.75rem);
+  line-height: 0.88;
+  transition: transform 0.65s var(--ease-out);
+}
+.desc {
+  grid-column: 8 / -1;
+  display: grid;
+  gap: 0.9rem;
+  justify-items: start;
+  max-width: 44ch;
+  color: var(--muted);
+  transition: color 0.55s var(--ease-out);
+}
+.cta {
+  color: var(--fg);
+  padding-block: 0.25rem;
+  border-bottom: 1px solid currentColor;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .row:hover {
+    color: var(--bg);
+  }
+  .row:hover .fill {
+    transform: scaleY(1);
+    transform-origin: 50% 0%;
+  }
+  .row:hover .name {
+    transform: translateX(clamp(0.5rem, 1.4vw, 1.5rem));
+  }
+  .row:hover .desc {
+    color: color-mix(in srgb, var(--bg) 78%, transparent);
+  }
+  .row:hover .num {
+    color: var(--signal);
+  }
+  .row:hover .cta {
+    color: var(--bg);
+  }
+}
+
+@media (max-width: 900px) {
+  .label,
+  .title {
+    grid-column: 1 / -1;
+  }
+  .row {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    row-gap: 0.75rem;
+  }
+  .num {
+    grid-column: 1;
+    padding-top: 0.5rem;
+  }
+  .name {
+    grid-column: 2;
+    font-size: clamp(2.4rem, 11vw, 4rem);
+  }
+  .desc {
+    grid-column: 2;
+  }
+}

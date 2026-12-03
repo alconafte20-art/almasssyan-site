@@ -1,0 +1,220 @@
+.radar {
+  overflow: hidden;
+}
+.grid {
+  align-items: center;
+  row-gap: 3rem;
+}
+
+.head {
+  grid-column: 1 / span 5;
+  display: grid;
+  gap: clamp(1.25rem, 2.4vw, 2.25rem);
+  align-content: center;
+}
+.title {
+  font-size: clamp(3.2rem, 7vw, 7.5rem);
+  line-height: 0.86;
+}
+.titleLine {
+  display: block;
+}
+.titleAccent {
+  color: var(--signal);
+}
+.text {
+  max-width: 40ch;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--gutter);
+  border-top: 1px solid var(--line);
+  padding-top: 0.5rem;
+}
+.country {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  width: 100%;
+  padding-block: 0.42rem;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--steel);
+  transition: color 0.35s var(--ease-out);
+}
+.code {
+  width: 1.6rem;
+  color: rgba(244, 242, 237, 0.34);
+  transition: color 0.35s var(--ease-out);
+}
+.countryOn {
+  color: var(--bone);
+}
+.countryOn .code {
+  color: var(--signal);
+}
+
+/* ------------------------------ Схема ----------------------------------- */
+
+.scope {
+  grid-column: 7 / -1;
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: min(100%, 86svh);
+  justify-self: end;
+}
+.svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ring {
+  fill: none;
+  stroke: rgba(244, 242, 237, 0.16);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.cross {
+  stroke: rgba(244, 242, 237, 0.07);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+.ringLabel,
+.north {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  fill: rgba(244, 242, 237, 0.4);
+}
+
+.route {
+  stroke: rgba(244, 242, 237, 0.2);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  transition: stroke 0.4s var(--ease-out);
+}
+.dot {
+  fill: var(--bone);
+  transition:
+    fill 0.4s var(--ease-out),
+    r 0.4s var(--ease-out);
+}
+.on .route {
+  stroke: var(--signal);
+  stroke-width: 1.6;
+}
+.on .dot {
+  fill: var(--signal);
+  r: 8px;
+}
+
+.home {
+  fill: var(--signal);
+}
+.homePulse {
+  fill: none;
+  stroke: var(--signal);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  opacity: 0.5;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .homePulse {
+    animation: home 2.6s var(--ease-out) infinite;
+  }
+}
+@keyframes home {
+  0% {
+    transform: scale(0.3);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.tag {
+  pointer-events: none;
+}
+.tagName {
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 800;
+  text-transform: uppercase;
+  fill: var(--bone);
+  paint-order: stroke;
+  stroke: var(--ink);
+  stroke-width: 6px;
+}
+.tagKm {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  fill: var(--signal);
+  paint-order: stroke;
+  stroke: var(--ink);
+  stroke-width: 5px;
+}
+
+.homeLabel {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.3rem 0.55rem;
+  transform: translate(1rem, 1rem);
+  background: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--line);
+  white-space: nowrap;
+}
+.homeMark {
+  width: 0.4rem;
+  height: 0.4rem;
+  background: var(--signal);
+}
+
+@media (max-width: 1000px) {
+  .head,
+  .scope {
+    grid-column: 1 / -1;
+  }
+  .scope {
+    justify-self: center;
+    max-width: min(100%, 34rem);
+    order: -1;
+  }
+  .head {
+    order: 1;
+  }
+}
+@media (max-width: 760px) {
+  .scope {
+    width: calc(100% + var(--margin) * 1.2);
+    max-width: none;
+    margin-inline: calc(var(--margin) * -0.6);
+  }
+  .ringLabel,
+  .north {
+    font-size: 19px;
+  }
+  .tagName {
+    font-size: 44px;
+  }
+  .tagKm {
+    font-size: 22px;
+  }
+  .country {
+    padding-block: 0.6rem;
+    gap: 0.6rem;
+  }
+}

@@ -1,0 +1,30 @@
+.nf {
+  min-height: 100svh;
+  display: grid;
+  align-items: end;
+  background: var(--bg);
+  color: var(--fg);
+  padding-block: calc(var(--header-h) + 2rem) clamp(2.5rem, 6vw, 5rem);
+}
+.inner {
+  display: grid;
+  gap: 1.5rem;
+}
+.code {
+  font-size: clamp(10rem, 42vw, 40rem);
+  line-height: 0.76;
+  color: var(--signal);
+}
+.text {
+  max-width: 36ch;
+}
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.home {
+  padding-block: 0.3rem;
+  border-bottom: 1px solid currentColor;
+}

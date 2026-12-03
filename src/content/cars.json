@@ -1,0 +1,3913 @@
+[
+  {
+    "id": 22300,
+    "slug": "mercedes-benz-a180l-2022-22300",
+    "brand": "Mercedes-Benz",
+    "model": "A180L",
+    "title": "Mercedes-Benz A180L",
+    "year": 2022,
+    "produced": "11.2022",
+    "condition": "used",
+    "mileageKm": 48616,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 20200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и динамичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Элегантный дизайн и премиальный стиль",
+      "Комфортный салон с качественной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22300/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22300/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T13:46:09+00:00",
+    "source": "https://t.me/almasssyan/22300",
+    "hidden": false
+  },
+  {
+    "id": 22276,
+    "slug": "bmw-x1-2023-22276",
+    "brand": "BMW",
+    "model": "X1",
+    "title": "BMW X1",
+    "year": 2023,
+    "produced": "09.2023",
+    "condition": "used",
+    "mileageKm": 38946,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Кофейный",
+    "price": {
+      "amount": 32100,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и экономичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Современный дизайн и стильный внешний вид",
+      "Просторный салон с комфортной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22276/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22276/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T13:20:05+00:00",
+    "source": "https://t.me/almasssyan/22276",
+    "hidden": false
+  },
+  {
+    "id": 22269,
+    "slug": "bmw-x1-2023-22269",
+    "brand": "BMW",
+    "model": "X1",
+    "title": "BMW X1",
+    "year": 2023,
+    "produced": "10.2023",
+    "condition": "used",
+    "mileageKm": 57640,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Коричневый",
+    "price": {
+      "amount": 33582,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и экономичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Современный дизайн и стильный внешний вид",
+      "Просторный салон с комфортной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22269/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22269/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22269/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22269/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22269/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22269/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22269/7.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-28T13:14:12+00:00",
+    "source": "https://t.me/almasssyan/22269",
+    "hidden": false
+  },
+  {
+    "id": 22261,
+    "slug": "bmw-320li-2022-22261",
+    "brand": "BMW",
+    "model": "320Li",
+    "title": "BMW 320Li",
+    "year": 2022,
+    "produced": "08.2022",
+    "condition": "used",
+    "mileageKm": 37000,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Бежевый",
+    "price": {
+      "amount": 26900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и надёжный автомобиль",
+      "Отличная управляемость и плавность хода",
+      "Элегантный дизайн и спортивный характер",
+      "Просторный салон с премиальной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [
+      "Окрашена левая передняя дверь"
+    ],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22261/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22261/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-28T12:20:34+00:00",
+    "source": "https://t.me/almasssyan/22261",
+    "hidden": false
+  },
+  {
+    "id": 22253,
+    "slug": "audi-a3l-2022-22253",
+    "brand": "Audi",
+    "model": "A3L",
+    "title": "Audi A3L",
+    "year": 2022,
+    "produced": "07.2022",
+    "condition": "used",
+    "mileageKm": 57373,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 18700,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и динамичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Стильный дизайн и спортивный характер",
+      "Просторный салон с комфортной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22253/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22253/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T08:22:09+00:00",
+    "source": "https://t.me/almasssyan/22253",
+    "hidden": false
+  },
+  {
+    "id": 22245,
+    "slug": "audi-a3l-2022-22245",
+    "brand": "Audi",
+    "model": "A3L",
+    "title": "Audi A3L",
+    "year": 2022,
+    "produced": "07.2022",
+    "condition": "used",
+    "mileageKm": 59654,
+    "mileageNote": null,
+    "colorExterior": "Синий",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 18700,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и динамичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Стильный дизайн и спортивный характер",
+      "Просторный салон с комфортной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22245/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22245/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T08:12:52+00:00",
+    "source": "https://t.me/almasssyan/22245",
+    "hidden": false
+  },
+  {
+    "id": 22237,
+    "slug": "audi-a4l-2022-22237",
+    "brand": "Audi",
+    "model": "A4L",
+    "title": "Audi A4L",
+    "year": 2022,
+    "produced": "01.2022",
+    "condition": "used",
+    "mileageKm": 56860,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 24700,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и надёжный автомобиль",
+      "Плавная езда и отличная управляемость",
+      "Элегантный дизайн и премиальный стиль",
+      "Просторный салон с высоким уровнем комфорта",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [
+      "Окрас4-x дверей под толщиномер без сьема и разбора были царапины"
+    ],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22237/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22237/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22237/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22237/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22237/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22237/6.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/22237/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22237/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T08:06:10+00:00",
+    "source": "https://t.me/almasssyan/22237",
+    "hidden": false
+  },
+  {
+    "id": 22229,
+    "slug": "audi-a3-2022-22229",
+    "brand": "Audi",
+    "model": "A3",
+    "title": "Audi A3",
+    "year": 2022,
+    "produced": "09.2022",
+    "condition": "used",
+    "mileageKm": 46536,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 18700,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и экономичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Стильный дизайн и спортивный характер",
+      "Комфортный салон с качественной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [
+      "Окрашено правое переднее крыло"
+    ],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22229/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22229/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T07:54:57+00:00",
+    "source": "https://t.me/almasssyan/22229",
+    "hidden": false
+  },
+  {
+    "id": 22221,
+    "slug": "audi-a3-2022-22221",
+    "brand": "Audi",
+    "model": "A3",
+    "title": "Audi A3",
+    "year": 2022,
+    "produced": "07.2022",
+    "condition": "used",
+    "mileageKm": 50031,
+    "mileageNote": null,
+    "colorExterior": "Тёмно-зелёный",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 19300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и экономичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Стильный дизайн и спортивный характер",
+      "Комфортный салон с качественной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22221/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22221/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-28T07:46:33+00:00",
+    "source": "https://t.me/almasssyan/22221",
+    "hidden": false
+  },
+  {
+    "id": 22213,
+    "slug": "bmw-320li-2021-22213",
+    "brand": "BMW",
+    "model": "320Li",
+    "title": "BMW 320Li",
+    "year": 2021,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 2400,
+    "mileageNote": null,
+    "colorExterior": "Синий",
+    "colorInterior": null,
+    "price": {
+      "amount": 26900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный двигатель и отличная производительность",
+      "Точная управляемость и комфортная езда",
+      "Элегантный дизайн и спортивный характер",
+      "Просторный салон с премиальной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22213/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22213/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:58:51+00:00",
+    "source": "https://t.me/almasssyan/22213",
+    "hidden": false
+  },
+  {
+    "id": 22205,
+    "slug": "skoda-octavia-2022-22205",
+    "brand": "Skoda",
+    "model": "Octavia",
+    "title": "Skoda Octavia",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 5500,
+    "mileageNote": null,
+    "colorExterior": "Синий",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 19400,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и надёжный двигатель",
+      "Отличная управляемость и плавность хода",
+      "Стильный дизайн и современный внешний вид",
+      "Просторный салон и вместительный багажник",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22205/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22205/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:49:54+00:00",
+    "source": "https://t.me/almasssyan/22205",
+    "hidden": false
+  },
+  {
+    "id": 22198,
+    "slug": "skoda-octavia-2022-22198",
+    "brand": "Skoda",
+    "model": "Octavia",
+    "title": "Skoda Octavia",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 4100,
+    "mileageNote": null,
+    "colorExterior": "Коричневый",
+    "colorInterior": null,
+    "price": {
+      "amount": 20900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и надёжный двигатель",
+      "Отличная управляемость и плавность хода",
+      "Элегантный дизайн и современный внешний вид",
+      "Просторный салон и вместительный багажник",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22198/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22198/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22198/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22198/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22198/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22198/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22198/7.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:41:52+00:00",
+    "source": "https://t.me/almasssyan/22198",
+    "hidden": false
+  },
+  {
+    "id": 22184,
+    "slug": "chevrolet-monza-2025-22184",
+    "brand": "Chevrolet",
+    "model": "Monza",
+    "title": "Chevrolet Monza",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 600,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": null,
+    "price": {
+      "amount": 10100,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и надёжный двигатель",
+      "Лёгкое управление и хорошая манёвренность",
+      "Современный дизайн и стильный внешний вид",
+      "Комфортный салон с продуманной эргономикой",
+      "Мультимедийная система и современные технологии"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22184/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22184/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22184/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22184/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22184/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22184/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22184/7.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:30:10+00:00",
+    "source": "https://t.me/almasssyan/22184",
+    "hidden": false
+  },
+  {
+    "id": 22176,
+    "slug": "volkswagen-magotan-2022-22176",
+    "brand": "Volkswagen",
+    "model": "Magotan",
+    "title": "Volkswagen Magotan",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 3900,
+    "mileageNote": null,
+    "colorExterior": "Чёрный",
+    "colorInterior": null,
+    "price": {
+      "amount": 16300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Надёжный и экономичный двигатель",
+      "Плавная езда и отличная управляемость",
+      "Элегантный дизайн и солидный внешний вид",
+      "Просторный салон с высоким уровнем комфорта",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22176/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22176/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:18:10+00:00",
+    "source": "https://t.me/almasssyan/22176",
+    "hidden": false
+  },
+  {
+    "id": 22168,
+    "slug": "volkswagen-tiguan-l-2022-22168",
+    "brand": "Volkswagen",
+    "model": "Tiguan L",
+    "title": "Volkswagen Tiguan L",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 2600,
+    "mileageNote": null,
+    "colorExterior": "Серебристый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 26300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Надёжный и динамичный двигатель",
+      "Комфортная езда и отличная управляемость",
+      "Стильный дизайн и солидный внешний вид",
+      "Просторный салон с высоким уровнем комфорта",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22168/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22168/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:09:35+00:00",
+    "source": "https://t.me/almasssyan/22168",
+    "hidden": false
+  },
+  {
+    "id": 22152,
+    "slug": "volkswagen-golf-2023-22152",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "title": "Volkswagen Golf",
+    "year": 2023,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 1900,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 19300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Экономичный и надёжный двигатель",
+      "Отличная управляемость и манёвренность",
+      "Стильный дизайн и современный внешний вид",
+      "Комфортный салон с продуманной эргономикой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22152/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22152/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T10:00:26+00:00",
+    "source": "https://t.me/almasssyan/22152",
+    "hidden": false
+  },
+  {
+    "id": 22145,
+    "slug": "geely-xingyuan-ex2-2025-22145",
+    "brand": "Geely",
+    "model": "Xingyuan EX2",
+    "title": "Geely Xingyuan EX2",
+    "year": 2025,
+    "produced": "02.2025",
+    "condition": "used",
+    "mileageKm": 1750,
+    "mileageNote": null,
+    "colorExterior": null,
+    "colorInterior": null,
+    "price": {
+      "amount": 9910,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Современный электрический автомобиль",
+      "Отличная манёвренность для города",
+      "Стильный и современный дизайн",
+      "Комфортный и просторный салон",
+      "Цифровые технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22145/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22145/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22145/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22145/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22145/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22145/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22145/7.jpg",
+        "w": 800,
+        "h": 449
+      }
+    ],
+    "postedAt": "2026-11-26T09:51:24+00:00",
+    "source": "https://t.me/almasssyan/22145",
+    "hidden": false
+  },
+  {
+    "id": 22131,
+    "slug": "geely-xingyuan-ex2-2025-22131",
+    "brand": "Geely",
+    "model": "Xingyuan EX2",
+    "title": "Geely Xingyuan EX2",
+    "year": 2025,
+    "produced": "10.2025",
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Сиреневый",
+    "colorInterior": null,
+    "price": {
+      "amount": 11100,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Современный электрический автомобиль",
+      "Манёвренный и удобный для города",
+      "Стильный современный дизайн",
+      "Комфортный и просторный салон",
+      "Цифровые технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22131/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22131/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22131/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22131/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22131/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22131/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22131/7.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-26T09:30:36+00:00",
+    "source": "https://t.me/almasssyan/22131",
+    "hidden": false
+  },
+  {
+    "id": 22123,
+    "slug": "audi-a3-2022-22123",
+    "brand": "Audi",
+    "model": "A3",
+    "title": "Audi A3",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 2700,
+    "mileageNote": null,
+    "colorExterior": "Зелёный",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 20900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Динамичный и экономичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Элегантный дизайн и спортивный стиль",
+      "Комфортный салон с качественной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22123/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22123/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-26T09:16:14+00:00",
+    "source": "https://t.me/almasssyan/22123",
+    "hidden": false
+  },
+  {
+    "id": 22116,
+    "slug": "audi-q3-2022-22116",
+    "brand": "Audi",
+    "model": "Q3",
+    "title": "Audi Q3",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 42037,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 25900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Надёжный и динамичный автомобиль",
+      "Отличная управляемость и манёвренность",
+      "Стильный дизайн и современный внешний вид",
+      "Комфортный салон с качественной отделкой",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22116/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22116/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22116/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22116/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22116/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22116/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22116/7.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-26T09:06:52+00:00",
+    "source": "https://t.me/almasssyan/22116",
+    "hidden": false
+  },
+  {
+    "id": 22108,
+    "slug": "toyota-camry-2025-22108",
+    "brand": "Toyota",
+    "model": "Camry",
+    "title": "Toyota Camry",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 1600,
+    "mileageNote": null,
+    "colorExterior": "Чёрный",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 18800,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": null,
+    "specs": [],
+    "features": [
+      "Надёжный и экономичный автомобиль",
+      "Плавная динамика и отличная управляемость",
+      "Современный дизайн и стильный внешний вид",
+      "Просторный салон и высокий уровень комфорта",
+      "Современные технологии и мультимедийная система"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22108/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22108/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-26T08:52:15+00:00",
+    "source": "https://t.me/almasssyan/22108",
+    "hidden": false
+  },
+  {
+    "id": 22098,
+    "slug": "mercedes-benz-sprinter-4wd-business-22098",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter 4WD Business",
+    "title": "Mercedes-Benz Sprinter 4WD Business",
+    "year": null,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": "Уточняется",
+    "colorExterior": "Чёрный",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 1256670,
+      "currency": "CNY"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Вместимость",
+        "value": "7 человек"
+      }
+    ],
+    "features": [
+      "Daimler 3.0T | 190 кВт | 440 Н·м",
+      "Полный привод | 7-ступенчатый автомат",
+      "Премиальный салон из кожи Nappa",
+      "Поворотные авиационные кресла второго ряда",
+      "Третий ряд раскладывается в спальное место",
+      "Скрытый винный шкаф и электрический чайник",
+      "Smart TV 50”, караоке, акустика Alpine 5.1",
+      "Потолок «Звёздное небо», атмосферная подсветка",
+      "Холодильник 18 л, очиститель воздуха",
+      "Роскошный Sprinter с полным приводом и эксклюзивным интерьером"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22098/1.jpg",
+        "w": 800,
+        "h": 451
+      },
+      {
+        "src": "/cars/22098/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22098/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22098/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22098/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22098/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22098/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22098/8.jpg",
+        "w": 800,
+        "h": 477
+      }
+    ],
+    "postedAt": "2026-11-25T19:06:54+00:00",
+    "source": "https://t.me/almasssyan/22098",
+    "hidden": false
+  },
+  {
+    "id": 22089,
+    "slug": "mercedes-benz-sprinter-4wd-business-22089",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter 4WD Business",
+    "title": "Mercedes-Benz Sprinter 4WD Business",
+    "year": null,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": "Уточняется",
+    "colorExterior": "Серебристый",
+    "colorInterior": "Чёрно-коричневый",
+    "price": {
+      "amount": 1256670,
+      "currency": "CNY"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Вместимость",
+        "value": "7 человек"
+      }
+    ],
+    "features": [
+      "Daimler 3.0T | 190 кВт | 440 Н·м",
+      "Полный привод | 7-ступенчатый автомат",
+      "Премиальный салон из кожи Nappa",
+      "Поворотные авиационные кресла",
+      "Третий ряд раскладывается в спальное место",
+      "Скрытый бар и электрический винный шкаф",
+      "Smart TV 50”, караоке, акустика Alpine 5.1",
+      "Потолок «Звёздное небо» и атмосферная подсветка",
+      "Холодильник, очиститель воздуха",
+      "Роскошный бизнес-автомобиль с полным приводом и богатой комплектацией"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22089/1.jpg",
+        "w": 800,
+        "h": 728
+      },
+      {
+        "src": "/cars/22089/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22089/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22089/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22089/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22089/6.jpg",
+        "w": 800,
+        "h": 533
+      }
+    ],
+    "postedAt": "2026-11-25T19:01:03+00:00",
+    "source": "https://t.me/almasssyan/22089",
+    "hidden": false
+  },
+  {
+    "id": 22069,
+    "slug": "mercedes-benz-sprinter-4wd-business-22069",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter 4WD Business",
+    "title": "Mercedes-Benz Sprinter 4WD Business",
+    "year": null,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": "Уточняется",
+    "colorExterior": "Белый",
+    "colorInterior": "Серый",
+    "price": {
+      "amount": 1256670,
+      "currency": "CNY"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Вместимость",
+        "value": "7 человек"
+      }
+    ],
+    "features": [
+      "Двигатель Daimler 3.0T",
+      "190 кВт / 440 Н·м / 7-ступенчатый автомат",
+      "Полный привод 4WD",
+      "Роскошный салон с кожей Nappa и ручной вышивкой",
+      "Поворотные авиационные кресла с электрорегулировкой",
+      "Третий ряд трансформируется в спальное место",
+      "Скрытый винный шкаф, барная зона и холодильник 18 л",
+      "Smart TV 50”, караоке KTV, аудиосистема Alpine 5.1",
+      "Потолок «Звёздное небо», атмосферная подсветка",
+      "Аккумулятор 100 Ah, инвертор 2000 Вт",
+      "Премиальный бизнес-автомобиль с полным приводом и роскошным оснащением"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22069/1.jpg",
+        "w": 800,
+        "h": 484
+      },
+      {
+        "src": "/cars/22069/2.jpg",
+        "w": 800,
+        "h": 487
+      },
+      {
+        "src": "/cars/22069/3.jpg",
+        "w": 800,
+        "h": 467
+      },
+      {
+        "src": "/cars/22069/4.jpg",
+        "w": 800,
+        "h": 479
+      },
+      {
+        "src": "/cars/22069/5.jpg",
+        "w": 800,
+        "h": 532
+      },
+      {
+        "src": "/cars/22069/6.jpg",
+        "w": 800,
+        "h": 532
+      },
+      {
+        "src": "/cars/22069/7.jpg",
+        "w": 800,
+        "h": 532
+      },
+      {
+        "src": "/cars/22069/8.jpg",
+        "w": 800,
+        "h": 532
+      }
+    ],
+    "postedAt": "2026-11-25T18:48:21+00:00",
+    "source": "https://t.me/almasssyan/22069",
+    "hidden": false
+  },
+  {
+    "id": 22053,
+    "slug": "mercedes-benz-sprinter-long-22053",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter Long",
+    "title": "Mercedes-Benz Sprinter Long",
+    "year": null,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": "Уточняется",
+    "colorExterior": "Белый",
+    "colorInterior": "Бежевый",
+    "price": {
+      "amount": 1256670,
+      "currency": "CNY"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Длина",
+        "value": "6,94 м"
+      },
+      {
+        "label": "Вместимость",
+        "value": "7 человек"
+      }
+    ],
+    "features": [
+      "Двигатель Daimler 3.0T",
+      "190 кВт / 440 Н·м / 7-ступенчатый автомат",
+      "Роскошный салон с отделкой натуральной кожей Nappa",
+      "Комфортные авиационные кресла с 10 регулировками",
+      "Электрическая подъёмная кровать",
+      "Встроенная кухня, холодильник 90 л и санузел",
+      "Smart TV 55”, аудиосистема Alpine 5.1",
+      "Кондиционер Dometic и автономный отопитель Eberspächer",
+      "Литиевая батарея 400 Ah и инвертор 3000 Вт",
+      "Бак чистой воды 120 л, бак серой воды 60 л",
+      "Полностью оборудованный премиальный автодом для комфортных путешествий"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22053/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/22053/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22053/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22053/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22053/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22053/6.jpg",
+        "w": 800,
+        "h": 537
+      },
+      {
+        "src": "/cars/22053/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22053/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T18:32:51+00:00",
+    "source": "https://t.me/almasssyan/22053",
+    "hidden": false
+  },
+  {
+    "id": 22046,
+    "slug": "mercedes-benz-sprinter-2022-22046",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter",
+    "title": "Mercedes-Benz Sprinter",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": null,
+    "mileageNote": "Автомобиль с пробегом",
+    "colorExterior": "Серый",
+    "colorInterior": null,
+    "price": {
+      "amount": 1250000,
+      "currency": "CNY"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Надёжный и практичный коммерческий автомобиль",
+      "Отличная производительность и устойчивость на дороге",
+      "Классический дизайн Mercedes-Benz",
+      "Просторный салон и функциональный интерьер",
+      "Вместительный грузовой отсек и универсальность для бизнеса"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22046/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22046/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22046/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22046/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22046/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22046/6.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-25T12:00:20+00:00",
+    "source": "https://t.me/almasssyan/22046",
+    "hidden": false
+  },
+  {
+    "id": 22040,
+    "slug": "mercedes-benz-sprinter-2022-22040",
+    "brand": "Mercedes-Benz",
+    "model": "Sprinter",
+    "title": "Mercedes-Benz Sprinter",
+    "year": 2022,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": null,
+    "mileageNote": "Автомобиль с пробегом",
+    "colorExterior": "Молочный",
+    "colorInterior": null,
+    "price": {
+      "amount": 1250000,
+      "currency": "CNY"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Надёжный и практичный коммерческий автомобиль",
+      "Отличная производительность и устойчивость на дороге",
+      "Классический дизайн Mercedes-Benz",
+      "Просторный салон и функциональный интерьер",
+      "Вместительный грузовой отсек и универсальность для бизнеса"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22040/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22040/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22040/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22040/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22040/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22040/6.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-25T11:55:52+00:00",
+    "source": "https://t.me/almasssyan/22040",
+    "hidden": false
+  },
+  {
+    "id": 22032,
+    "slug": "geely-cowboy-2026-22032",
+    "brand": "Geely",
+    "model": "Cowboy",
+    "title": "Geely Cowboy",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 13200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Современный и экономичный кроссовер",
+      "Отличная манёвренность и комфорт в управлении",
+      "Брутальный дизайн и выразительный экстерьер",
+      "Удобный салон с продуманной эргономикой",
+      "Современная мультимедийная система и интеллектуальные технологии комфорта"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22032/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22032/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22032/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22032/4.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/22032/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22032/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22032/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22032/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T10:23:36+00:00",
+    "source": "https://t.me/almasssyan/22032",
+    "hidden": false
+  },
+  {
+    "id": 22016,
+    "slug": "geely-cowboy-2026-22016",
+    "brand": "Geely",
+    "model": "Cowboy",
+    "title": "Geely Cowboy",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 13200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [
+      "Современный и экономичный кроссовер",
+      "Отличная манёвренность и комфорт в управлении",
+      "Брутальный дизайн и выразительный экстерьер",
+      "Удобный салон с продуманной эргономикой",
+      "Современная мультимедийная система и интеллектуальные технологии комфорта"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22016/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22016/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T10:08:08+00:00",
+    "source": "https://t.me/almasssyan/22016",
+    "hidden": false
+  },
+  {
+    "id": 22001,
+    "slug": "geely-coolray-2026-22001",
+    "brand": "Geely",
+    "model": "Coolray",
+    "title": "Geely Coolray",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 8800,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Коробка передач",
+        "value": "Механическая (МКПП)"
+      }
+    ],
+    "features": [
+      "Экономичный и надёжный двигатель",
+      "Отличная манёвренность и управляемость",
+      "Современный спортивный дизайн",
+      "Комфортный салон с продуманной эргономикой",
+      "Мультимедийная система и современные технологии комфорта"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/22001/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22001/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22001/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22001/4.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/22001/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22001/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/22001/7.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-25T10:02:50+00:00",
+    "source": "https://t.me/almasssyan/22001",
+    "hidden": false
+  },
+  {
+    "id": 21994,
+    "slug": "geely-coolray-2026-21994",
+    "brand": "Geely",
+    "model": "Coolray",
+    "title": "Geely Coolray",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 8800,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Коробка передач",
+        "value": "Механическая (МКПП)"
+      }
+    ],
+    "features": [
+      "Экономичный и надёжный двигатель",
+      "Отличная манёвренность и управляемость",
+      "Современный спортивный дизайн",
+      "Комфортный салон с продуманной эргономикой",
+      "Мультимедийная система и современные технологии комфорта"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21994/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21994/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21994/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21994/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21994/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21994/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21994/7.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T09:57:17+00:00",
+    "source": "https://t.me/almasssyan/21994",
+    "hidden": false
+  },
+  {
+    "id": 21986,
+    "slug": "geely-coolray-2026-21986",
+    "brand": "Geely",
+    "model": "Coolray рестайлинг",
+    "title": "Geely Coolray рестайлинг",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 11000,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Коробка передач",
+        "value": "Автоматическая (АКПП)"
+      }
+    ],
+    "features": [
+      "Динамичный и экономичный двигатель",
+      "Отличная управляемость и манёвренность",
+      "Современный спортивный дизайн",
+      "Комфортный салон с качественной отделкой",
+      "Мультимедийная система и интеллектуальные функции помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21986/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21986/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T09:42:43+00:00",
+    "source": "https://t.me/almasssyan/21986",
+    "hidden": false
+  },
+  {
+    "id": 21978,
+    "slug": "toyota-bz3x-2026-21978",
+    "brand": "Toyota",
+    "model": "bZ3X",
+    "title": "Toyota bZ3X",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Чёрный",
+    "colorInterior": "Оранжевый",
+    "price": {
+      "amount": 20200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Современный полностью электрический кроссовер",
+      "Плавный ход и эффективная электрическая силовая установка",
+      "Стильный дизайн и современная светодиодная оптика",
+      "Просторный салон с комфортной посадкой",
+      "Большой мультимедийный экран и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21978/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21978/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21978/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21978/4.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/21978/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21978/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21978/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21978/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T09:12:15+00:00",
+    "source": "https://t.me/almasssyan/21978",
+    "hidden": false
+  },
+  {
+    "id": 21962,
+    "slug": "toyota-bz3x-2026-21962",
+    "brand": "Toyota",
+    "model": "bZ3X",
+    "title": "Toyota bZ3X",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 20200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Современный полностью электрический кроссовер",
+      "Плавный ход и эффективная электрическая силовая установка",
+      "Стильный дизайн и современная светодиодная оптика",
+      "Просторный салон с комфортной посадкой",
+      "Большой мультимедийный экран и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21962/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21962/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-25T07:41:09+00:00",
+    "source": "https://t.me/almasssyan/21962",
+    "hidden": false
+  },
+  {
+    "id": 21954,
+    "slug": "toyota-bz3x-2026-21954",
+    "brand": "Toyota",
+    "model": "bZ3X",
+    "title": "Toyota bZ3X",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Оранжевый",
+    "price": {
+      "amount": 20200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Современный полностью электрический кроссовер",
+      "Плавный ход и эффективная электрическая силовая установка",
+      "Стильный дизайн и современная светодиодная оптика",
+      "Просторный салон с комфортной посадкой",
+      "Большой мультимедийный экран и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21954/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21954/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21954/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21954/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21954/5.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21954/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21954/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21954/8.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-25T05:49:18+00:00",
+    "source": "https://t.me/almasssyan/21954",
+    "hidden": false
+  },
+  {
+    "id": 21947,
+    "slug": "zeekr-x-2025-21947",
+    "brand": "Zeekr",
+    "model": "X",
+    "title": "Zeekr X",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 3773,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 22900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический компактный кроссовер",
+      "Отличная динамика и манёвренность",
+      "Современный дизайн и стильный экстерьер",
+      "Комфортный салон с качественной отделкой",
+      "Передовые мультимедийные технологии и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21947/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21947/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21947/3.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/21947/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21947/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21947/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21947/7.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-23T16:28:27+00:00",
+    "source": "https://t.me/almasssyan/21947",
+    "hidden": false
+  },
+  {
+    "id": 21940,
+    "slug": "zeekr-x-2025-21940",
+    "brand": "Zeekr",
+    "model": "X",
+    "title": "Zeekr X",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 7723,
+    "mileageNote": null,
+    "colorExterior": "Зелёный",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 22500,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический компактный кроссовер",
+      "Отличная динамика и манёвренность",
+      "Современный дизайн и стильный экстерьер",
+      "Комфортный салон с качественной отделкой",
+      "Передовые мультимедийные технологии и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21940/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21940/2.jpg",
+        "w": 800,
+        "h": 449
+      },
+      {
+        "src": "/cars/21940/3.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/21940/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21940/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21940/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21940/7.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T16:21:18+00:00",
+    "source": "https://t.me/almasssyan/21940",
+    "hidden": false
+  },
+  {
+    "id": 21934,
+    "slug": "voyah-free-2025-21934",
+    "brand": "Voyah",
+    "model": "FREE",
+    "title": "Voyah FREE",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 7400,
+    "mileageNote": null,
+    "colorExterior": "Зелёный",
+    "colorInterior": "Бордовый",
+    "price": {
+      "amount": 26200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "hybrid",
+    "specs": [],
+    "features": [
+      "Современная гибридная силовая установка",
+      "Мощный двигатель и отличная динамика",
+      "Стильный дизайн и выразительный экстерьер",
+      "Просторный премиальный салон",
+      "Современные мультимедийные технологии и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21934/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21934/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21934/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21934/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21934/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21934/6.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T16:07:40+00:00",
+    "source": "https://t.me/almasssyan/21934",
+    "hidden": false
+  },
+  {
+    "id": 21927,
+    "slug": "voyah-free-2025-21927",
+    "brand": "Voyah",
+    "model": "FREE",
+    "title": "Voyah FREE",
+    "year": 2025,
+    "produced": "06.2025",
+    "condition": "used",
+    "mileageKm": 15000,
+    "mileageNote": null,
+    "colorExterior": "Серый",
+    "colorInterior": "Тёмный",
+    "price": {
+      "amount": 25800,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": null,
+    "specs": [],
+    "features": [
+      "Премиальный семейный SUV с современными технологиями",
+      "Мощная динамика и комфортная плавность хода",
+      "Стильный дизайн и выразительный внешний вид",
+      "Просторный салон с премиальной отделкой",
+      "Современная мультимедийная система и интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21927/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21927/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21927/3.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/21927/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21927/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21927/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21927/7.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-23T15:49:06+00:00",
+    "source": "https://t.me/almasssyan/21927",
+    "hidden": false
+  },
+  {
+    "id": 21921,
+    "slug": "xiaomi-yu7-max-2025-21921",
+    "brand": "Xiaomi",
+    "model": "YU7 MAX",
+    "title": "Xiaomi YU7 MAX",
+    "year": 2025,
+    "produced": "06.2025",
+    "condition": "used",
+    "mileageKm": 14200,
+    "mileageNote": null,
+    "colorExterior": "Мятный",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 42600,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический премиальный спортивный SUV",
+      "Мощная динамика, полный привод и впечатляющее ускорение",
+      "Современный футуристичный дизайн и эффектный силуэт",
+      "Просторный салон с премиальной отделкой",
+      "Передовые мультимедийные технологии и интеллектуальные системы управления"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21921/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21921/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21921/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21921/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21921/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21921/6.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T13:12:38+00:00",
+    "source": "https://t.me/almasssyan/21921",
+    "hidden": false
+  },
+  {
+    "id": 21915,
+    "slug": "xiaomi-yu7-max-2025-21915",
+    "brand": "Xiaomi",
+    "model": "YU7 MAX",
+    "title": "Xiaomi YU7 MAX",
+    "year": 2025,
+    "produced": "06.2025",
+    "condition": "used",
+    "mileageKm": 13000,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": null,
+    "price": {
+      "amount": 42100,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический премиальный спортивный SUV",
+      "Мощная динамика, полный привод и впечатляющее ускорение",
+      "Современный футуристичный дизайн и эффектный силуэт",
+      "Просторный салон с премиальной отделкой",
+      "Передовые",
+      "мультимедийные технологии и интеллектуальные системы управления"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21915/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21915/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21915/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21915/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21915/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21915/6.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T13:05:18+00:00",
+    "source": "https://t.me/almasssyan/21915",
+    "hidden": false
+  },
+  {
+    "id": 21909,
+    "slug": "zeekr-001-you-2023-21909",
+    "brand": "Zeekr",
+    "model": "001 YOU",
+    "title": "Zeekr 001 YOU",
+    "year": 2023,
+    "produced": "10.2023",
+    "condition": "used",
+    "mileageKm": 29000,
+    "mileageNote": null,
+    "colorExterior": "Синий",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 25000,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический премиальный лифтбек",
+      "Мощная динамика и плавность хода",
+      "Спортивный дизайн и эффектный силуэт",
+      "Просторный салон с премиальной отделкой",
+      "Современные мультимедийные технологии и интеллектуальные системы управления"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21909/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21909/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21909/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21909/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21909/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21909/6.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T12:57:28+00:00",
+    "source": "https://t.me/almasssyan/21909",
+    "hidden": false
+  },
+  {
+    "id": 21902,
+    "slug": "zeekr-001-u-2025-21902",
+    "brand": "Zeekr",
+    "model": "001 U",
+    "title": "Zeekr 001 U",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 3601,
+    "mileageNote": null,
+    "colorExterior": "Белый",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 34300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический премиальный лифтбек",
+      "Мощная динамика и плавность хода",
+      "Спортивный дизайн и эффектный силуэт",
+      "Просторный салон с премиальной отделкой",
+      "Современные мультимедийные технологии и интеллектуальные системы управления"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21902/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21902/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21902/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21902/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21902/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21902/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21902/7.jpg",
+        "w": 450,
+        "h": 800
+      }
+    ],
+    "postedAt": "2026-11-23T11:14:47+00:00",
+    "source": "https://t.me/almasssyan/21902",
+    "hidden": false
+  },
+  {
+    "id": 21894,
+    "slug": "zeekr-9x-ultra-2025-21894",
+    "brand": "Zeekr",
+    "model": "9X Ultra",
+    "title": "Zeekr 9X Ultra",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 12121,
+    "mileageNote": null,
+    "colorExterior": "Чёрный",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 66900,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "hybrid",
+    "specs": [],
+    "features": [
+      "Премиальная гибридная силовая установка",
+      "Высокая мощность и впечатляющая динамика",
+      "Элегантный дизайн и эксклюзивная комплектация Ultra",
+      "Роскошный салон с максимальным комфортом",
+      "Передовые мультимедийные технологии и интеллектуальные системы управления"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21894/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21894/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21894/3.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/21894/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21894/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21894/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21894/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21894/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T11:05:37+00:00",
+    "source": "https://t.me/almasssyan/21894",
+    "hidden": false
+  },
+  {
+    "id": 21879,
+    "slug": "zeekr-9x-ultra-2025-21879",
+    "brand": "Zeekr",
+    "model": "9X Ultra",
+    "title": "Zeekr 9X Ultra",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 22172,
+    "mileageNote": null,
+    "colorExterior": "Чёрный",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 64300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "hybrid",
+    "specs": [],
+    "features": [
+      "Современная гибридная система нового поколения",
+      "Высокая мощность и плавность хода",
+      "Эффектный дизайн с премиальными деталями",
+      "Просторный салон с повышенным уровнем комфорта",
+      "Передовые технологии и интеллектуальные функции управления"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21879/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21879/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21879/3.jpg",
+        "w": 450,
+        "h": 800
+      },
+      {
+        "src": "/cars/21879/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21879/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21879/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21879/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21879/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T10:48:41+00:00",
+    "source": "https://t.me/almasssyan/21879",
+    "hidden": false
+  },
+  {
+    "id": 21870,
+    "slug": "zeekr-x-2025-21870",
+    "brand": "Zeekr",
+    "model": "X",
+    "title": "Zeekr X",
+    "year": 2025,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 6611,
+    "mileageNote": null,
+    "colorExterior": "Зелёный",
+    "colorInterior": "Оранжевый",
+    "price": {
+      "amount": 26200,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "Полностью электрический премиальный кроссовер",
+      "Динамичное ускорение и отличная управляемость",
+      "Яркий современный дизайн экстерьера",
+      "Технологичный салон с премиальной отделкой Современные мультимедийные и интеллектуальные системы"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21870/1.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/2.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/3.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/4.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/5.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/6.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/7.jpg",
+        "w": 800,
+        "h": 450
+      },
+      {
+        "src": "/cars/21870/8.jpg",
+        "w": 800,
+        "h": 450
+      }
+    ],
+    "postedAt": "2026-11-23T10:25:36+00:00",
+    "source": "https://t.me/almasssyan/21870",
+    "hidden": false
+  },
+  {
+    "id": 21869,
+    "slug": "honda-civic-1-5-turbo-21869",
+    "brand": "Honda",
+    "model": "Civic 1.5 Turbo",
+    "title": "Honda Civic 1.5 Turbo",
+    "year": null,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": null,
+    "colorExterior": null,
+    "colorInterior": null,
+    "price": {
+      "amount": 16500,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Двигатель",
+        "value": "1.5T Turbo"
+      },
+      {
+        "label": "Мощность",
+        "value": "129 л.с."
+      }
+    ],
+    "features": [
+      "Белый / чёрный салон",
+      "Чёрный / чёрный салон"
+    ],
+    "notes": [],
+    "status": [
+      "В наличии в Хоргосе",
+      "Экспортные документы готовы",
+      "Готов к экспорту"
+    ],
+    "photos": [],
+    "postedAt": "2026-11-18T10:00:50+00:00",
+    "source": "https://t.me/almasssyan/21869",
+    "hidden": false
+  },
+  {
+    "id": 21867,
+    "slug": "mazda-cx-50-21867",
+    "brand": "Mazda",
+    "model": "CX-50",
+    "title": "Mazda CX-50",
+    "year": null,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": null,
+    "colorExterior": null,
+    "colorInterior": null,
+    "price": {
+      "amount": 21000,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": null,
+    "specs": [],
+    "features": [
+      "Синий",
+      "Zircon Sand (Циркониевый песок)"
+    ],
+    "notes": [],
+    "status": [
+      "В наличии в Хоргосе"
+    ],
+    "photos": [
+      {
+        "src": "/cars/21867/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21867/2.jpg",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "postedAt": "2026-11-17T11:29:37+00:00",
+    "source": "https://t.me/almasssyan/21867",
+    "hidden": false
+  },
+  {
+    "id": 21857,
+    "slug": "xiaomi-yu7-max-2026-21857",
+    "brand": "Xiaomi",
+    "model": "YU7 MAX",
+    "title": "Xiaomi YU7 MAX",
+    "year": 2026,
+    "produced": null,
+    "condition": "unknown",
+    "mileageKm": null,
+    "mileageNote": null,
+    "colorExterior": null,
+    "colorInterior": null,
+    "price": {
+      "amount": 58000,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ev",
+    "specs": [],
+    "features": [
+      "690 л.с. | AWD | 3,23 сек до 100 км/ч",
+      "Полный привод — два электромотора",
+      "Запас хода до 760 км (CLTC)",
+      "Панорамный дисплей HyperVision",
+      "Премиальный салон с массажем и вентиляцией"
+    ],
+    "notes": [],
+    "status": [
+      "В наличии в Хоргосе",
+      "Отстоялся 180 дней",
+      "Готов к экспорту"
+    ],
+    "photos": [
+      {
+        "src": "/cars/21857/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/2.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/3.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/4.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/5.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/6.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/7.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/8.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/9.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21857/10.jpg",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "postedAt": "2026-11-16T08:18:19+00:00",
+    "source": "https://t.me/almasssyan/21857",
+    "hidden": false
+  },
+  {
+    "id": 21850,
+    "slug": "bmw-x1-288-2026-21850",
+    "brand": "BMW",
+    "model": "X1 288",
+    "title": "BMW X1 288",
+    "year": 2026,
+    "produced": null,
+    "condition": "new",
+    "mileageKm": 0,
+    "mileageNote": null,
+    "colorExterior": null,
+    "colorInterior": null,
+    "price": {
+      "amount": 35000,
+      "currency": "USD",
+      "from": true
+    },
+    "variants": [
+      {
+        "label": "Белый / Чёрный",
+        "year": 2026,
+        "price": {
+          "amount": 36300,
+          "currency": "USD"
+        }
+      },
+      {
+        "label": "Угольно-чёрный / Чёрный",
+        "year": 2026,
+        "price": {
+          "amount": 36300,
+          "currency": "USD"
+        }
+      },
+      {
+        "label": "Серый / Чёрный",
+        "year": 2026,
+        "price": {
+          "amount": 39300,
+          "currency": "USD"
+        }
+      },
+      {
+        "label": "Белый / Чёрный",
+        "year": 2025,
+        "price": {
+          "amount": 35000,
+          "currency": "USD"
+        }
+      },
+      {
+        "label": "Угольно-чёрный / Чёрный",
+        "year": 2025,
+        "price": {
+          "amount": 35000,
+          "currency": "USD"
+        }
+      }
+    ],
+    "powertrain": "ice",
+    "specs": [],
+    "features": [],
+    "notes": [],
+    "status": [
+      "В наличии в Хоргосе",
+      "Отстоялся 180 дней",
+      "Без пробега",
+      "Готов к экспорту"
+    ],
+    "photos": [
+      {
+        "src": "/cars/21850/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21850/2.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21850/3.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21850/4.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21850/5.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21850/6.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21850/7.jpg",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "postedAt": "2026-11-16T08:01:35+00:00",
+    "source": "https://t.me/almasssyan/21850",
+    "hidden": false
+  },
+  {
+    "id": 21838,
+    "slug": "geely-monjaro-awd-2025-21838",
+    "brand": "Geely",
+    "model": "Monjaro AWD",
+    "title": "Geely Monjaro AWD",
+    "year": 2025,
+    "produced": "08.2025",
+    "condition": "used",
+    "mileageKm": 3500,
+    "mileageNote": null,
+    "colorExterior": null,
+    "colorInterior": null,
+    "price": {
+      "amount": 18500,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "ice",
+    "specs": [
+      {
+        "label": "Привод",
+        "value": "AWD — полный"
+      },
+      {
+        "label": "Комплектация",
+        "value": "МАКСИМАЛЬНАЯ"
+      }
+    ],
+    "features": [
+      "Панорамная крыша",
+      "Вентиляция и подогрев сидений",
+      "Три экрана мультимедиа",
+      "Камеры 360° и адаптивный круиз-контроль"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21838/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21838/2.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21838/3.jpg",
+        "w": 600,
+        "h": 800
+      },
+      {
+        "src": "/cars/21838/4.jpg",
+        "w": 600,
+        "h": 800
+      },
+      {
+        "src": "/cars/21838/5.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21838/6.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21838/7.jpg",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "postedAt": "2026-11-15T09:53:52+00:00",
+    "source": "https://t.me/almasssyan/21838",
+    "hidden": false
+  },
+  {
+    "id": 21830,
+    "slug": "li-auto-l6-pro-2024-21830",
+    "brand": "Li Auto",
+    "model": "L6 Pro",
+    "title": "Li Auto L6 Pro",
+    "year": 2024,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 19000,
+    "mileageNote": null,
+    "colorExterior": "Слоновая кость",
+    "colorInterior": "Белый",
+    "price": {
+      "amount": 26500,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "hybrid",
+    "specs": [],
+    "features": [
+      "Гибридная силовая установка",
+      "Большие мультимедийные экраны",
+      "Комфортный просторный салон",
+      "Интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21830/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/2.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/3.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/4.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/5.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/6.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/7.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21830/8.jpg",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "postedAt": "2026-11-11T16:17:17+00:00",
+    "source": "https://t.me/almasssyan/21830",
+    "hidden": false
+  },
+  {
+    "id": 21820,
+    "slug": "li-auto-l6-pro-2024-21820",
+    "brand": "Li Auto",
+    "model": "L6 Pro",
+    "title": "Li Auto L6 Pro",
+    "year": 2024,
+    "produced": null,
+    "condition": "used",
+    "mileageKm": 18600,
+    "mileageNote": null,
+    "colorExterior": "Чёрный",
+    "colorInterior": "Чёрный",
+    "price": {
+      "amount": 27300,
+      "currency": "USD"
+    },
+    "variants": [],
+    "powertrain": "hybrid",
+    "specs": [],
+    "features": [
+      "Гибридная силовая установка",
+      "Большие мультимедийные экраны",
+      "Комфортный просторный салон",
+      "Интеллектуальные системы помощи водителю"
+    ],
+    "notes": [],
+    "status": [],
+    "photos": [
+      {
+        "src": "/cars/21820/1.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/2.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/3.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/4.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/5.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/6.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/7.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/8.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/9.jpg",
+        "w": 800,
+        "h": 600
+      },
+      {
+        "src": "/cars/21820/10.jpg",
+        "w": 800,
+        "h": 600
+      }
+    ],
+    "postedAt": "2026-11-11T16:06:55+00:00",
+    "source": "https://t.me/almasssyan/21820",
+    "hidden": false
+  }
+]

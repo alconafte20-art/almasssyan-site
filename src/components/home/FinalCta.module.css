@@ -1,0 +1,85 @@
+.cta {
+  /* локальная тема «сигнал»: красный фон, тёмный текст */
+  --bg: var(--signal);
+  --fg: #0a0a0b;
+  --muted: rgba(10, 10, 11, 0.62);
+  --line: rgba(10, 10, 11, 0.22);
+  --line-strong: rgba(10, 10, 11, 0.5);
+  --accent: #0a0a0b;
+  --error: #0a0a0b;
+  --stamp: #0a0a0b;
+  color-scheme: light;
+  position: relative;
+  background: var(--bg);
+  color: var(--fg);
+  padding-block: clamp(5rem, 11vw, 11rem);
+}
+.cta ::selection {
+  background: var(--ink);
+  color: var(--bone);
+}
+
+.grid {
+  row-gap: 3.5rem;
+  align-items: start;
+}
+.side {
+  grid-column: 1 / span 6;
+  display: grid;
+  gap: clamp(1.25rem, 2.2vw, 2rem);
+}
+.title {
+  font-size: clamp(3.6rem, 9vw, 10rem);
+  line-height: 0.84;
+}
+.line {
+  display: block;
+}
+.text {
+  max-width: 34ch;
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+}
+
+.direct {
+  display: grid;
+  gap: 0.9rem;
+  padding-top: 1.5rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid var(--line-strong);
+}
+.direct a {
+  display: grid;
+  gap: 0.15rem;
+  justify-self: start;
+}
+.direct a .mono {
+  color: var(--muted);
+}
+.phone {
+  font-size: clamp(1.4rem, 2.2vw, 2.1rem);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  transition: opacity 0.3s var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .direct a:hover .phone {
+    opacity: 0.6;
+  }
+}
+
+.formWrap {
+  grid-column: 8 / -1;
+  padding-top: clamp(0rem, 1vw, 1rem);
+}
+
+.cta :global(.lead) {
+  color: inherit;
+}
+
+@media (max-width: 1000px) {
+  .side,
+  .formWrap {
+    grid-column: 1 / -1;
+  }
+}

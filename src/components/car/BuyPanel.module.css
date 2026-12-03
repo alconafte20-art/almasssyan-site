@@ -1,0 +1,56 @@
+.actions {
+  display: grid;
+  gap: 0.5rem;
+}
+.hint {
+  padding-top: 0.5rem;
+  line-height: 1.6;
+}
+
+.dock {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .dock {
+    position: fixed;
+    z-index: 150;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.6rem 0.6rem calc(0.6rem + env(safe-area-inset-bottom)) var(--margin);
+    background: var(--ink);
+    color: var(--bone);
+    border-top: 1px solid rgba(244, 242, 237, 0.14);
+    transform: translateY(110%);
+    transition: transform 0.55s var(--ease-out);
+  }
+  .dockOn {
+    transform: none;
+  }
+  .dockInfo {
+    display: grid;
+    min-width: 0;
+  }
+  .dockInfo span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .dockInfo b {
+    font-size: 1.15rem;
+  }
+  .dockBtn {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    min-height: 3.2rem;
+    padding: 0 1.4rem;
+    background: var(--signal);
+    color: #fff;
+  }
+}
