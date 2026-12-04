@@ -1,4 +1,5 @@
-import { site, waLink, defaultWaText } from '@/content/site';
+import { site } from '@/content/site';
+import { Phone } from '@/components/ui/Phone';
 import { TLink } from './Transition';
 import styles from './Footer.module.css';
 
@@ -22,19 +23,15 @@ export function Footer() {
         </div>
 
         <div className={styles.col}>
-          <p className="mono muted">WhatsApp</p>
+          <p className="mono muted">Телефон и WhatsApp</p>
           <ul className={styles.list}>
-            <li>
-              <a href={waLink(contacts.manager.whatsapp, defaultWaText)} target="_blank" rel="noopener noreferrer">
-                {contacts.manager.phone}
-                <span className={styles.hint}>менеджер в Хоргосе</span>
-              </a>
+            <li className={styles.phoneItem}>
+              <Phone phone={contacts.manager.phone} whatsapp={contacts.manager.whatsapp} size="sm" />
+              <span className={styles.hint}>менеджер в Хоргосе</span>
             </li>
-            <li>
-              <a href={waLink(contacts.main.whatsapp, defaultWaText)} target="_blank" rel="noopener noreferrer">
-                {contacts.main.phone}
-                <span className={styles.hint}>Алмас · видеосозвон</span>
-              </a>
+            <li className={styles.phoneItem}>
+              <Phone phone={contacts.main.phone} whatsapp={contacts.main.whatsapp} size="sm" />
+              <span className={styles.hint}>Алмас · видеосозвон</span>
             </li>
           </ul>
         </div>

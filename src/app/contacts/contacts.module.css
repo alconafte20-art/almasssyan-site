@@ -13,34 +13,18 @@
   align-items: center;
   padding-block: clamp(1.5rem, 3vw, 3rem);
   border-bottom: 1px solid var(--line-strong);
-  transition: color 0.5s var(--ease-out);
 }
 .phoneLabel {
   grid-column: 1 / span 3;
   color: var(--muted);
 }
+/* номер — звонок, кнопка рядом — WhatsApp (см. components/ui/Phone) */
 .phoneNum {
-  grid-column: 4 / span 6;
-  font-size: clamp(3rem, 7.6vw, 8.5rem);
-  line-height: 0.84;
-  white-space: nowrap;
-  transition: transform 0.7s var(--ease-out);
+  grid-column: 4 / span 7;
 }
 .phoneNote {
-  grid-column: 10 / -1;
+  grid-column: 11 / -1;
   font-size: var(--fs-small);
-}
-.phoneGo {
-  grid-column: 10 / -1;
-  color: var(--signal);
-}
-@media (hover: hover) and (pointer: fine) {
-  .phone:hover {
-    color: var(--signal);
-  }
-  .phone:hover .phoneNum {
-    transform: translateX(clamp(0.5rem, 1.5vw, 1.75rem));
-  }
 }
 
 .channels {
@@ -105,12 +89,8 @@
   }
   .phoneLabel,
   .phoneNum,
-  .phoneNote,
-  .phoneGo {
+  .phoneNote {
     grid-column: 1;
-  }
-  .phoneNum {
-    font-size: clamp(2.6rem, 13vw, 5rem);
   }
   .channels {
     grid-template-columns: 1fr;

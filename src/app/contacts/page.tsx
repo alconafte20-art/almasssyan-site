@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import { withBase } from '@/content/site';
-import { site, waLink, defaultWaText } from '@/content/site';
+import { site, withBase } from '@/content/site';
+import { Phone } from '@/components/ui/Phone';
 import { PageHead } from '@/components/core/PageHead';
 import { Reveal } from '@/components/motion/Reveal';
 import { LeadForm } from '@/components/forms/LeadForm';
@@ -9,7 +9,7 @@ import styles from './contacts.module.css';
 
 export const metadata: Metadata = {
   title: 'Контакты',
-  description: `WhatsApp ${site.contacts.manager.phone} (менеджер в Хоргосе) и ${site.contacts.main.phone} (Алмас, видеосозвон перед оплатой). Telegram, Instagram, YouTube.`,
+  description: `Телефон и WhatsApp: ${site.contacts.manager.phone} (менеджер в Хоргосе) и ${site.contacts.main.phone} (Алмас, видеосозвон перед оплатой). Telegram, Instagram, YouTube.`,
   alternates: { canonical: withBase('/contacts') },
 };
 
@@ -32,13 +32,10 @@ export default function ContactsPage() {
         <div className="container">
           <ul className={styles.phoneList}>
             {phones.map((p) => (
-              <li key={p.whatsapp}>
-                <a className={styles.phone} href={waLink(p.whatsapp, defaultWaText)} target="_blank" rel="noopener noreferrer">
-                  <span className={`mono ${styles.phoneLabel}`}>{p.label}</span>
-                  <span className={`display ${styles.phoneNum}`}>{p.phone}</span>
-                  <span className={`muted ${styles.phoneNote}`}>{p.note}</span>
-                  <span className={`mono ${styles.phoneGo}`}>Написать →</span>
-                </a>
+              <li key={p.whatsapp} className={styles.phone}>
+                <span className={`mono ${styles.phoneLabel}`}>{p.label}</span>
+                <Phone phone={p.phone} whatsapp={p.whatsapp} size="lg" className={styles.phoneNum} />
+                <span className={`muted ${styles.phoneNote}`}>{p.note}</span>
               </li>
             ))}
           </ul>

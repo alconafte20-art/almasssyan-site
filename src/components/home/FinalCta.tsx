@@ -1,5 +1,6 @@
-import { site, waLink, defaultWaText } from '@/content/site';
+import { site } from '@/content/site';
 import { Reveal } from '@/components/motion/Reveal';
+import { Phone } from '@/components/ui/Phone';
 import { LeadForm } from '@/components/forms/LeadForm';
 import styles from './FinalCta.module.css';
 
@@ -24,14 +25,14 @@ export function FinalCta({ index = '07', source = 'home' }: { index?: string; so
 
           <div className={styles.direct}>
             <p className="mono">Или напрямую</p>
-            <a href={waLink(contacts.manager.whatsapp, defaultWaText)} target="_blank" rel="noopener noreferrer">
-              <span className="mono">WhatsApp · менеджер</span>
-              <span className={styles.phone}>{contacts.manager.phone}</span>
-            </a>
-            <a href={waLink(contacts.main.whatsapp, defaultWaText)} target="_blank" rel="noopener noreferrer">
-              <span className="mono">WhatsApp · Алмас</span>
-              <span className={styles.phone}>{contacts.main.phone}</span>
-            </a>
+            <div className={styles.contact}>
+              <span className="mono">Менеджер в Хоргосе</span>
+              <Phone phone={contacts.manager.phone} whatsapp={contacts.manager.whatsapp} />
+            </div>
+            <div className={styles.contact}>
+              <span className="mono">Алмас · видеосозвон</span>
+              <Phone phone={contacts.main.phone} whatsapp={contacts.main.whatsapp} />
+            </div>
           </div>
         </div>
 

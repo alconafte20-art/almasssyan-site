@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { site, waLink, defaultWaText } from '@/content/site';
 import { gsap, useGsap } from '@/lib/gsap';
+import { Phone } from '@/components/ui/Phone';
 import { TLink } from './Transition';
 import { useLenis } from './SmoothScroll';
 import styles from './Header.module.css';
@@ -142,26 +143,14 @@ export function Header({ stock }: { stock: number }) {
           ))}
         </nav>
         <div className={styles.menuFoot}>
-          <a
-            data-menu-meta
-            className={styles.menuContact}
-            href={waLink(site.contacts.manager.whatsapp, defaultWaText)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span className="mono muted">WhatsApp · менеджер</span>
-            <span className={styles.menuPhone}>{site.contacts.manager.phone}</span>
-          </a>
-          <a
-            data-menu-meta
-            className={styles.menuContact}
-            href={waLink(site.contacts.main.whatsapp, defaultWaText)}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span className="mono muted">WhatsApp · Алмас</span>
-            <span className={styles.menuPhone}>{site.contacts.main.phone}</span>
-          </a>
+          <div data-menu-meta className={styles.menuContact}>
+            <span className="mono muted">Менеджер в Хоргосе</span>
+            <Phone phone={site.contacts.manager.phone} whatsapp={site.contacts.manager.whatsapp} size="sm" />
+          </div>
+          <div data-menu-meta className={styles.menuContact}>
+            <span className="mono muted">Алмас · видеосозвон</span>
+            <Phone phone={site.contacts.main.phone} whatsapp={site.contacts.main.whatsapp} size="sm" />
+          </div>
           <div data-menu-meta className={`${styles.menuSocials} mono`}>
             <a href={site.socials.telegram.url} target="_blank" rel="noopener noreferrer">
               Telegram

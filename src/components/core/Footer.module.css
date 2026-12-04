@@ -30,6 +30,14 @@
   gap: 0.1rem;
   transition: color 0.4s var(--ease-out);
 }
+.phoneItem {
+  display: grid;
+  gap: 0.35rem;
+  justify-items: start;
+}
+.phoneItem + .phoneItem {
+  margin-top: 0.4rem;
+}
 .hint {
   font-family: var(--font-mono);
   font-size: var(--fs-mono);

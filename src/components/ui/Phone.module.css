@@ -1,0 +1,90 @@
+.phone {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.9rem;
+}
+
+/* сам номер — звонок; подчёркивание показывает, что на него можно нажать */
+.phone .num {
+  display: inline;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
+  white-space: nowrap;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: max(1.5px, 0.065em);
+  text-underline-offset: 0.2em;
+  text-decoration-color: color-mix(in srgb, currentColor 70%, transparent);
+  transition:
+    text-decoration-color 0.3s var(--ease-out),
+    opacity 0.3s var(--ease-out);
+}
+
+.phone .wa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2rem;
+  padding: 0.3rem 0.6rem;
+  color: inherit;
+  box-shadow: inset 0 0 0 1px currentColor;
+  font-size: 0.68rem;
+  white-space: nowrap;
+  transition:
+    background 0.3s var(--ease-out),
+    color 0.3s var(--ease-out);
+}
+
+.sm .num {
+  font-size: clamp(1.05rem, 1.25vw, 1.3rem);
+}
+.md .num {
+  font-size: clamp(1.4rem, 2.2vw, 2.1rem);
+}
+.lg .num {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7.6vw, 8.5rem);
+  font-weight: 800;
+  line-height: 0.84;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  text-decoration-thickness: 0.035em;
+  text-underline-offset: 0.08em;
+}
+.lg .wa {
+  min-height: 2.6rem;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.76rem;
+}
+.lg {
+  gap: 0.75rem 1.5rem;
+}
+
+.phone .num:focus-visible,
+.phone .wa:focus-visible {
+  outline-offset: 4px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .phone .num:hover {
+    text-decoration-color: currentColor;
+  }
+  .phone .wa:hover {
+    background: var(--fg);
+    color: var(--bg);
+    box-shadow: inset 0 0 0 1px var(--fg);
+  }
+}
+
+@media (max-width: 760px) {
+  /* на телефоне — крупнее зона нажатия */
+  .phone .wa {
+    min-height: 2.5rem;
+    padding-inline: 0.8rem;
+  }
+  .lg .num {
+    font-size: clamp(2.6rem, 13vw, 5rem);
+  }
+}
