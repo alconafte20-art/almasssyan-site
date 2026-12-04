@@ -43,13 +43,13 @@ export const site = {
     /** Единый номер Алмаса: WhatsApp и видеосозвон перед оплатой */
     main: {
       label: 'Алмас · WhatsApp и видеосозвон',
-      phone: '+7 909 919-64-60',
+      phone: '+7 909 919 64 60',
       whatsapp: '79099196460',
     },
     /** Менеджер в Хоргосе */
     manager: {
       label: 'Менеджер в Хоргосе · WhatsApp',
-      phone: '+7 777 8 555 333',
+      phone: '+7 777 855 53 33',
       whatsapp: '77778555333',
     },
     telegramManagers: [
